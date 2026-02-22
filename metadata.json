@@ -1,0 +1,7 @@
+{
+  "name": "Campus-ERP",
+  "description": "An integrated student management system featuring role-based access (Student, Staff, Admin), AI assistance, payment processing, and advanced academic tracking with a modern orange/black aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
